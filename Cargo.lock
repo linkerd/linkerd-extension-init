@@ -850,7 +850,6 @@ dependencies = [
  "anyhow",
  "clap",
  "json-patch",
- "jsonptr",
  "k8s-openapi",
  "kube",
  "kubert",

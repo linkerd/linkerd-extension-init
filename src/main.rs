@@ -1,7 +1,10 @@
 use anyhow::{anyhow, Result};
 use clap::Parser;
-use json_patch::{AddOperation, PatchOperation::Add};
-use jsonptr::{ParseError, PointerBuf};
+use json_patch::{
+    jsonptr::{ParseError, PointerBuf},
+    AddOperation,
+    PatchOperation::Add,
+};
 use k8s_openapi::api::core::v1::{ConfigMap, Namespace};
 use kube::{
     api::{Api, Patch, PatchParams, ResourceExt},
