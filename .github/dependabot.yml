@@ -1,9 +1,13 @@
+# Dependabot runs on Mondays and Thursdays. Updates are grouped to reduce the
+# number of individual PRs.
 version: 2
 updates:
   - package-ecosystem: "cargo"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "cron"
+      cronjob: "0 3 * * 1,4"
+      timezone: "Etc/UTC"
     open-pull-requests-limit: 10
     groups:
       # kube and k8s-openapi must move together or the build breaks
@@ -41,7 +45,9 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "cron"
+      cronjob: "0 3 * * 1,4"
+      timezone: "Etc/UTC"
     open-pull-requests-limit: 3
     labels:
       - "dependencies"
@@ -52,7 +58,9 @@ updates:
       - "/"
       - ".github/actions/docker-build"
     schedule:
-      interval: "weekly"
+      interval: "cron"
+      cronjob: "0 3 * * 1,4"
+      timezone: "Etc/UTC"
     open-pull-requests-limit: 3
     groups:
       actions:
