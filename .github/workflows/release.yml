@@ -59,6 +59,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-    - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5
+    - uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5
       with:
         name: linkerd-extension-init ${{ needs.tag.outputs.tag }}
